@@ -113,7 +113,7 @@ vLLM is a community project. Our compute resources for development and testing a
 - NVIDIA
 - Replicate
 - Roblox
-- RunPod
+- Runpod
 - Sequoia Capital
 - Trainy
 - UC Berkeley
